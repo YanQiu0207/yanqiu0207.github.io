@@ -1,5 +1,5 @@
 ---
-title: AOI
+title: AOI 算法
 published: 2026-04-12
 updated: 2026-04-12
 description: AOI（感兴趣的区域）算法在游戏服务器中用于管理玩家视野，包括网格化、十字链表、灯塔和四叉树等多种实现方案。
@@ -9,7 +9,7 @@ draft: false
 lang: zh_CN
 ---
 
-# AOI
+# AOI 算法
 
 **什么是 AOI**
 AOI，全称为 Area Of Interest，翻译为 **感兴趣的区域**，通俗地讲是一个对象在场景中的视野。它能观察到视野中其它对象的一举一动，同时它也在某些对象的视野中，也被这些对象观察着

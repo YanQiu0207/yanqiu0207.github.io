@@ -4,7 +4,7 @@ published: 2026-04-12
 updated: 2026-04-12
 description: 游戏家族系统从单体架构演进到分片架构，通过 FamilyMaster 负责路由与分配，FamilyNode 承载数据与业务，实现了职责分离、故障隔离与线性扩展。
 tags: [游戏架构, 分布式设计, 系统设计, 扩展性, 故障隔离]
-category: 游戏架构设计
+category: 游戏开发
 draft: false
 lang: zh_CN
 ---

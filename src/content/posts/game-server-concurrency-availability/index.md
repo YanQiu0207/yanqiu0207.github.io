@@ -4,7 +4,7 @@ published: 2026-04-12
 updated: 2026-04-12
 description: 通过水平扩展、服务分类、故障容灾等技术手段实现游戏服务端的高并发处理和高可用架构。
 tags: [游戏服务, 高并发, 分布式系统, 系统设计, 容灾]
-category: 游戏服务开发
+category: 游戏开发
 draft: false
 lang: zh_CN
 ---
