@@ -29,3 +29,6 @@ yarn.lock
 # ide
 .idea
 *.iml
+
+# bug-record
+fix-bug.md
