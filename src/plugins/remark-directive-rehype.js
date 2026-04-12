@@ -12,10 +12,7 @@ export function parseDirectiveNode() {
 				// biome-ignore lint/suspicious/noAssignInExpressions: <check later>
 				const data = node.data || (node.data = {});
 				node.attributes = node.attributes || {};
-				if (
-					node.children.length > 0 &&
-					node.children[0].data?.directiveLabel
-				) {
+				if (node.children.length > 0 && node.children[0].data?.directiveLabel) {
 					// Add a flag to the node to indicate that it has a directive label
 					node.attributes["has-directive-label"] = true;
 				}
