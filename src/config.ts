@@ -16,8 +16,8 @@ export const siteConfig: SiteConfig = {
 		fixed: false, // Hide the theme color picker for visitors
 	},
 	banner: {
-		enable: false,
-		src: "assets/images/demo-banner.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+		enable: true, // Display a banner image on the homepage and post pages
+		src: "/images/fa_huan.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 		position: "center", // Equivalent to object-position, only supports 'top', 'center', 'bottom'. 'center' by default
 		credit: {
 			enable: false, // Display the credit text of the banner image
@@ -36,6 +36,16 @@ export const siteConfig: SiteConfig = {
 		//   theme: 'light',              // (Optional) Either 'light' or 'dark', set only if you have different favicons for light and dark mode
 		//   sizes: '32x32',              // (Optional) Size of the favicon, set only if you have favicons of different sizes
 		// }
+		{
+			src: "/favicon/lie_quan.png",
+			theme: "light",
+			sizes: "192x192",
+		},
+		{
+			src: "/favicon/lie_quan.png",
+			theme: "dark",
+			sizes: "192x192",
+		},
 	],
 };
 
@@ -53,7 +63,7 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "/get_fu_lei_fang.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	avatar: "/images/get_fu_lei_fang.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "YanQiu",
 	bio: "游戏后端开发，喜欢分享技术和生活点滴",
 	links: [
