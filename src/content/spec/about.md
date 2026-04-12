@@ -1,9 +1,21 @@
 # About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
 
-::github{repo="saicaca/fuwari"}
+你好，我是 YanQiu。
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+一名后端开发工程师，平时主要关注：
+
+- 游戏服务端
+- 分布式系统
+- 架构设计
+- 性能优化
+
+这个博客主要用来记录：
+
+- 技术学习笔记
+- 项目经验总结
+- 架构设计思考
+- 一些值得沉淀的方法论
+
+## 联系我
+
+- GitHub: [YanQiu0207](https://github.com/YanQiu0207)
