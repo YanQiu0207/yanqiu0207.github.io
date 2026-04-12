@@ -31,4 +31,4 @@ yarn.lock
 *.iml
 
 # bug-record
-fix-bug.md
+bug-fix.md
